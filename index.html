@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MD. Rakib Ahmed | Jr Pentester (Intern) · Bug Hunter · CTF Player</title>
+<meta name="description" content="Portfolio of MD. Rakib Ahmed, Jr Pentester (Intern), Bug Hunter and CTF player from Sylhet, Bangladesh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Orbitron:wght@700;900&family=Rajdhani:wght@500;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07070a;--red:#ff2a2a;--red2:#8a0b0b;--tx:#f2eeee;--mut:#a59a9a;--card:rgba(255,255,255,.045);--line:rgba(255,60,60,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:'Space Grotesk',sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg.ic{width:1em;height:1em;fill:currentColor;vertical-align:-.12em}
+svg.st{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#glow{position:fixed;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,42,42,.18),transparent 65%);pointer-events:none;transform:translate(-50%,-50%);z-index:0;left:50%;top:30%}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;backdrop-filter:blur(12px);background:rgba(7,7,10,.6);border-bottom:1px solid var(--line)}
+nav b{font:700 18px 'JetBrains Mono';color:var(--red);text-shadow:0 0 14px rgba(255,42,42,.7)}
+nav div a{margin-left:22px;font-size:14px;color:var(--mut);transition:.2s}
+nav div a:hover{color:#fff}
+section{position:relative;z-index:1;padding:100px 5vw;max-width:1200px;margin:auto}
+h2{font-size:clamp(34px,6vw,62px);font-weight:700;margin-bottom:34px;line-height:1.1}
+h2 span{color:var(--red)}
+/* section heading effects, each different */
+#about h2{font-family:Orbitron;font-weight:900}
+#about h2.on{animation:type 1.4s steps(18) both,glt 3.5s 1.5s infinite}
+@keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@keyframes glt{92%,100%{text-shadow:none}94%{text-shadow:3px 0 #0ff,-3px 0 var(--red)}96%{text-shadow:-3px 0 #0ff,3px 0 var(--red)}}
+#skills h2{font-family:Rajdhani;letter-spacing:3px}
+#skills h2.on{animation:slide 1s both}
+@keyframes slide{from{opacity:0;transform:translateX(-80px);filter:blur(8px)}}
+#projects h2{font-family:Anton;font-weight:400;letter-spacing:2px}
+#projects h2.on{animation:flip 1s both}
+@keyframes flip{from{opacity:0;transform:perspective(500px) rotateX(-90deg)}}
+#experience h2{font-family:Orbitron;font-weight:900}
+#experience h2.on{animation:track 1.2s both}
+@keyframes track{from{opacity:0;letter-spacing:.5em}}
+#certs h2{font-family:Rajdhani;letter-spacing:3px}
+#certs h2.on{background:linear-gradient(100deg,#fff 30%,var(--red) 50%,#fff 70%) 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 3s linear infinite}
+#certs h2.on span{color:inherit}
+@keyframes shine{to{background-position:-250% 0}}
+#contact h2{font-family:Anton;font-weight:400;letter-spacing:2px}
+#contact h2.on{animation:pop 1s both}
+@keyframes pop{0%{opacity:0;transform:scale(.3)}60%{transform:scale(1.12)}100%{opacity:1;transform:none}}
+/* HERO */
+.hero{min-height:100vh;max-width:none;display:grid;place-items:center;padding-top:90px;overflow:hidden}
+#rain{position:absolute;inset:0;width:100%;height:100%;opacity:.22;z-index:0}
+.hero::after{content:"";position:absolute;left:-20%;right:-20%;bottom:0;height:42%;background-image:linear-gradient(rgba(255,42,42,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(255,42,42,.35) 1px,transparent 1px);background-size:56px 56px;transform:perspective(380px) rotateX(62deg);transform-origin:bottom;mask-image:linear-gradient(transparent,#000 70%);animation:grid 2.4s linear infinite;z-index:0}
+@keyframes grid{to{background-position:0 56px}}
+.big{position:absolute;top:13%;left:50%;transform:translateX(-50%);font-family:Anton;font-style:italic;font-size:clamp(70px,19vw,270px);line-height:1;white-space:nowrap;background:linear-gradient(#ff4a3a,#b30f0f 60%,#3a0505);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 40px rgba(255,30,30,.45));animation:pulse 4s ease-in-out infinite;user-select:none;z-index:1}
+@keyframes pulse{50%{filter:drop-shadow(0 0 70px rgba(255,30,30,.75))}}
+.stage{position:relative;z-index:2;width:100%;max-width:1150px;padding:0 5vw;display:grid;grid-template-columns:1.2fr 360px;gap:50px;align-items:center;margin-top:90px}
+.photo{position:relative;justify-self:center;animation:float 6s ease-in-out infinite;max-width:360px}
+@keyframes float{50%{transform:translateY(-12px)}}
+.photo img{width:100%;border-radius:6px;display:block;box-shadow:0 0 0 1px var(--line),0 30px 80px rgba(255,20,20,.35)}
+.photo::before,.photo::after{content:"";position:absolute;width:26px;height:26px;border:2px solid var(--red);z-index:3}
+.photo::before{top:-8px;left:-8px;border-right:0;border-bottom:0}
+.photo::after{bottom:-8px;right:-8px;border-left:0;border-top:0}
+.scan{position:absolute;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--red),transparent);box-shadow:0 0 18px var(--red);animation:scan 3.5s ease-in-out infinite;z-index:3}
+@keyframes scan{0%,100%{top:0}50%{top:calc(100% - 3px)}}
+.tag{position:absolute;font:700 11px 'JetBrains Mono';background:var(--red);color:#000;padding:2px 7px;z-index:4;border-radius:2px}
+.hi{font-family:'JetBrains Mono';color:var(--red);font-size:14px}
+.name{font-family:Orbitron;font-weight:900;font-size:clamp(30px,4.4vw,58px);line-height:1.15;margin:8px 0 14px;text-transform:uppercase}
+.name .w{display:inline-block;margin-right:.3em}
+.name .l{display:inline-block;color:#fff;text-shadow:0 0 12px rgba(255,42,42,.9),0 0 30px rgba(255,42,42,.5);animation:wave 2.6s ease-in-out infinite,hue 5s linear infinite}
+@keyframes wave{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-10px)}}
+@keyframes hue{0%,100%{color:#fff}50%{color:#ff6a5a}}
+.type{font:700 18px 'JetBrains Mono';min-height:30px}
+.type i{display:inline-block;width:9px;height:18px;background:var(--red);vertical-align:-3px;margin-left:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.soc{display:flex;gap:12px;margin-top:18px}
+.soc a{width:44px;height:44px;border-radius:50%;border:1px solid var(--red);display:grid;place-items:center;font-size:20px;transition:.25s;background:rgba(0,0,0,.4)}
+.soc a:hover{background:var(--red);color:#000;transform:translateY(-4px) rotate(8deg);box-shadow:0 8px 24px rgba(255,42,42,.6)}
+.btns{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+.btn{padding:11px 22px;border-radius:999px;font-weight:700;font-size:14px;border:1px solid var(--red);transition:.25s;display:inline-block}
+.btn.p{background:var(--red);color:#000;box-shadow:0 0 24px rgba(255,42,42,.5)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(255,42,42,.5)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,170px));gap:12px;margin-top:22px}
+.stat{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-family:Anton;font-size:32px;color:var(--red);font-weight:400}
+.stat span{font-size:12px;color:var(--mut)}
+/* ticker */
+.ticker{position:relative;z-index:2;overflow:hidden;border-block:1px solid var(--line);background:#0c0306;padding:14px 0}
+.ticker div{display:flex;gap:40px;width:max-content;animation:mq 28s linear infinite;font-family:Anton;font-size:26px;letter-spacing:1px}
+.ticker span::after{content:" ♦";color:var(--red);margin-left:40px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* content */
+.about p{color:#d6cccc;font-size:18px;max-width:780px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font:12px 'JetBrains Mono';border:1px solid var(--line);padding:5px 12px;border-radius:999px;color:#ffb0b0;transition:.25s}
+.chips span:hover{background:var(--red);color:#000;transform:scale(1.1) rotate(-2deg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;transition:border-color .3s,box-shadow .3s;position:relative;overflow:hidden;display:block}
+.card:hover{border-color:var(--red);box-shadow:0 12px 40px rgba(255,30,30,.2)}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--mut);font-size:14px}
+.card .k{font:11px 'JetBrains Mono';color:var(--red)}
+.card ul{margin:8px 0 0 18px;color:var(--mut);font-size:14px}
+.card .chips{margin-top:12px}
+.sk h3{font-family:Rajdhani;font-size:22px;letter-spacing:1px;color:var(--red)}
+.sk{grid-column:1/-1}
+.pr{display:grid;gap:14px;margin-top:6px}
+.pr div b{font-weight:500;font-size:14px;display:flex;justify-content:space-between}
+.bar{height:7px;background:#240808;border-radius:9px;overflow:hidden;margin-top:5px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red2),var(--red));transition:width 1.6s cubic-bezier(.2,.8,.2,1);position:relative}
+.bar i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:mq2 2s linear infinite}
+@keyframes mq2{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.proj{perspective:800px}
+.proj .card{transform-style:preserve-3d;transition:transform .15s,border-color .3s,box-shadow .3s}
+.proj .card::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.12),transparent);transform:skewX(-20deg);transition:.7s}
+.proj .card:hover::after{left:130%}
+.lead{color:var(--mut);margin:-14px 0 30px;max-width:640px}
+.tl{position:relative;border-left:2px solid var(--line);padding-left:26px;display:grid;gap:22px}
+.tl::before{content:"";position:absolute;left:-2px;top:0;width:2px;height:0;background:var(--red);box-shadow:0 0 12px var(--red);transition:height 2s}
+.tl.on::before{height:100%}
+.tl .card{overflow:visible}
+.tl .card::before{content:"";position:absolute;left:-34px;top:26px;width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 14px var(--red);animation:ping 2s infinite}
+@keyframes ping{50%{box-shadow:0 0 0 9px rgba(255,42,42,0)}}
+.cert{text-align:center}
+.cert .ic{font-size:34px;color:var(--red);margin-bottom:8px;animation:spin 6s linear infinite}
+@keyframes spin{50%{transform:rotateY(180deg)}}
+.contact{text-align:center}
+.contact .grid{max-width:900px;margin:0 auto 34px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.contact .card{text-align:center;padding:28px 20px}
+.contact .card .ic{font-size:34px;color:var(--red);display:block;margin:0 auto 10px;animation:bob 2.4s ease-in-out infinite}
+.contact .card:hover{transform:translateY(-6px)}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.contact .card h3{font-size:16px;word-break:break-word}
+footer{position:relative;z-index:1;text-align:center;padding:30px;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(26px);transition:1s}
+.rv.on{opacity:1;transform:none}
+h2.rv.on{transform:none}
+@media(max-width:900px){.stage{grid-template-columns:1fr;text-align:center}.photo{max-width:290px;order:-1}.soc,.btns{justify-content:center}.stats{margin-inline:auto}.big{top:9%}nav div a:nth-child(n+4){display:none}.about p{margin:auto}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="glow"></div>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="i-in" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9.75h4V21H3zM9.75 9.75h3.8v1.6h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.66 4.8 6.12V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="i-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></symbol>
+</defs></svg>
+
+<nav><b>&lt; r@sec /&gt;</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero" id="home">
+  <canvas id="rain"></canvas>
+  <div class="big">PORTFOLIO</div>
+  <div class="stage">
+    <div>
+      <div class="hi">&gt; Hello, I'm</div>
+      <h1 class="name" id="nm">MD. RAKIB AHMED</h1>
+      <div class="type"><span id="tw"></span><i></i></div>
+      <div class="soc">
+        <a href="https://www.linkedin.com/in/md-rakib-ahmed-44a3a0407/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic"><use href="#i-in"/></svg></a>
+        <a href="mailto:contact.mdrakibahmed@gmail.com" aria-label="Email"><svg class="ic st"><use href="#i-mail"/></svg></a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Sylhet,Bangladesh" target="_blank" rel="noopener" aria-label="Location"><svg class="ic st"><use href="#i-pin"/></svg></a>
+      </div>
+      <div class="btns"><a class="btn p" href="#contact">Get in touch</a><a class="btn" href="#projects">View my labs</a></div>
+      <div class="stats">
+        <div class="stat"><b data-n="2">0</b><span>Labs solved</span></div>
+        <div class="stat"><b data-n="2">0</b><span>Projects</span></div>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="rakib.jpg" alt="MD. Rakib Ahmed">
+      <div class="scan"></div>
+      <span class="tag" style="top:12px;right:-14px">WEB SEC</span>
+      <span class="tag" style="top:46%;left:-16px">BUG HUNTER</span>
+      <span class="tag" style="bottom:20px;right:-14px">CTF</span>
+    </div>
+  </div>
+</header>
+
+<div class="ticker"><div id="tk"></div></div>
+
+<section id="about" class="about">
+  <h2 class="rv">About <span>me</span></h2>
+  <p class="rv">I break web apps the way attackers do, then write the fix the way a defender would. I learn by doing: every PortSwigger, TryHackMe and PEH capstone lab I finish turns into a repeatable method I can bring to a real engagement.</p><br>
+  <p class="rv">My goal as a Jr Pentester is simple: find the bug early, explain the risk in plain words, and help the team ship safer software.</p>
+  <div class="chips rv" id="chips" style="margin-top:18px"></div>
+</section>
+
+<section id="skills"><h2 class="rv">Skills & <span>Technologies</span></h2><div class="grid" id="skillGrid"></div></section>
+<section id="projects"><h2 class="rv">Projects & <span>labs</span></h2><div class="grid proj" id="projGrid"></div></section>
+<section id="experience"><h2 class="rv">Experi<span>ence</span></h2><p class="lead rv">Building practical experience in Cybersecurity, Web Application Penetration Testing.</p><div class="tl rv" id="exp"></div></section>
+<section id="certs"><h2 class="rv">Certifi<span>cations</span></h2><div class="grid" id="certGrid"></div></section>
+
+<section id="contact" class="contact">
+  <h2 class="rv">Let's <span>connect</span></h2>
+  <div class="grid rv">
+    <a class="card" href="mailto:contact.mdrakibahmed@gmail.com"><svg class="ic st"><use href="#i-mail"/></svg><span class="k">EMAIL</span><h3>contact.mdrakibahmed@gmail.com</h3></a>
+    <a class="card" href="https://www.linkedin.com/in/md-rakib-ahmed-44a3a0407/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-in"/></svg><span class="k">LINKEDIN</span><h3>linkedin.com/in/md-rakib-ahmed-44a3a0407</h3></a>
+    <a class="card" href="https://www.google.com/maps/search/?api=1&query=Sylhet,Bangladesh" target="_blank" rel="noopener"><svg class="ic st"><use href="#i-pin"/></svg><span class="k">LOCATION</span><h3>Sylhet, Bangladesh</h3></a>
+  </div>
+  <a class="btn p" href="mailto:contact.mdrakibahmed@gmail.com">Send an email</a>
+</section>
+<footer>© 2026 MD. Rakib Ahmed · Sylhet, Bangladesh</footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const typing=["Jr Pentester (Intern)","Bug Hunter","CTF Player","Web App Security"];
+const skillCats=[
+ ["Languages",["Python","Bash"]],
+ ["Development Tools",["Git","GitHub"]],
+ ["Security Tools & Technologies",["Nmap","Nessus","Nuclei","SQLMap","ffuf","httpx","Subfinder","Katana"]],
+ ["Core Security Competencies",["Web Application Security","OWASP Top 10","Vulnerability Assessment","Reconnaissance","Reporting"]],
+ ["Soft Skills",["Problem Solving","Team Leadership","Communication","Technical Documentation","Collaboration","Analytical Thinking","Time Management"]]
+];
+const prof=[["Python",45],["Burp Suite",60],["Security Report Writing",60],["Linux & Security Tools",40],["Networking",65]];
+const projects=[
+ ["Website Penetration Testing (PEH Capstone Labs)","Solved the web capstone labs end to end: recon and enumeration, finding vulnerabilities, exploiting them and documenting each step.","Web Pentest · PEH",["Recon and enumeration","OWASP Top 10 testing","Proof-of-concept notes"]],
+ ["Active Directory Penetration Testing (Internal Pentest)","Internal pentest practice in an Active Directory lab: enumerating the domain, finding weak spots and moving through the network.","Internal Pentest · AD",["Domain enumeration","Credential and privilege attacks","Findings and fixes write-up"]],
+ ["PortSwigger Web Security Academy","Practising Burp Suite on real vulnerability classes, one lab at a time, and keeping a method for each.","Burp Suite · Labs",["SQL injection and XSS","Access control, auth and SSRF","Burp Repeater and Intruder workflows"]],
+ ["TryHackMe Rooms","Guided rooms and challenges for offensive security basics, Linux, networking and CTF-style problem solving.","TryHackMe · CTF",["Enumeration and exploitation basics","Linux and networking rooms","CTF-style challenges"]]
+];
+const experience=[
+ ["Cybersecurity Trainee","Byte Capsule — EHP Batch 11 · March — October 2026",["Undergoing structured ethical hacking training covering web, network, and system security.","Completing hands-on lab assignments on real-world attack and defense scenarios.","Building a strong foundation in offensive security under professional instruction."]],
+ ["Junior Penetration Tester Intern","Self-Directed Lab Practice · December 2026 — Present",["Following responsible disclosure practices and ethical hacking principles.","Performed web app vulnerability assessments based on OWASP Top 10."]]
+];
+const certs=[
+ ["Ethical Hacking Professional (EHP), Batch 11","Byte Capsule · 2026"],
+ ["TODO: Certification from LinkedIn","TODO: Issuer · Year"]
+];
+const ticker=["BURP SUITE","OWASP TOP 10","XSS","SQL INJECTION","IDOR","SSRF","NMAP","ACTIVE DIRECTORY","PORTSWIGGER","TRYHACKME","BUG BOUNTY","CTF"];
+const chip=a=>a.map(t=>`<span>${t}</span>`).join('');
+$('#tk').innerHTML=[...ticker,...ticker].map(t=>`<span>${t}</span>`).join('');
+$('#chips').innerHTML=chip(["Web Pentesting","Bug Hunting","CTF","Active Directory","OWASP"]);
+$('#skillGrid').innerHTML=skillCats.map(c=>`<div class="card rv sk"><h3>${c[0]}</h3><div class="chips">${chip(c[1])}</div></div>`).join('')
+ +`<div class="card rv sk"><h3>Proficiency Level</h3><div class="pr">${prof.map(p=>`<div><b><span>${p[0]}</span><span>${p[1]}%</span></b><div class="bar"><i data-w="${p[1]}"></i></div></div>`).join('')}</div></div>`;
+$('#projGrid').innerHTML=projects.map(p=>`<div class="card rv"><span class="k">${p[2]}</span><h3>${p[0]}</h3><p>${p[1]}</p><ul>${p[3].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+$('#exp').innerHTML=experience.map(e=>`<div class="card"><span class="k">${e[1]}</span><h3>${e[0]}</h3><ul>${e[2].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+$('#certGrid').innerHTML=certs.map(c=>`<div class="card cert rv"><svg class="ic st"><use href="#i-badge"/></svg><span class="k">${c[1]}</span><h3>${c[0]}</h3></div>`).join('');
+/* animated name */
+$('#nm').innerHTML=$('#nm').textContent.split(' ').map((w,wi)=>`<span class="w">${[...w].map((ch,i)=>`<span class="l" style="animation-delay:${(wi*4+i)*.09}s">${ch}</span>`).join('')}</span>`).join('');
+/* typing */
+let i=0,j=0,del=false;const tw=$('#tw');
+(function t(){const w=typing[i];tw.textContent=w.slice(0,j);
+ if(!del&&j===w.length){del=true;return setTimeout(t,1300)}
+ if(del&&j===0){del=false;i=(i+1)%typing.length}
+ j+=del?-1:1;setTimeout(t,del?40:80)})();
+/* reveal, bars */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');e.target.querySelectorAll('[data-w]').forEach(b=>b.style.width=b.dataset.w+'%');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.stat b').forEach(b=>{const n=+b.dataset.n;let c=0;const s=setInterval(()=>{c++;if(c>=n)clearInterval(s);b.textContent=c+'+'},500)});
+/* 3D tilt on project cards */
+document.querySelectorAll('.proj .card').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*10}deg) rotateX(${-y*10}deg)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
+/* cursor glow */
+addEventListener('pointermove',e=>{const g=$('#glow');g.style.left=e.clientX+'px';g.style.top=e.clientY+'px'});
+/* hero code rain */
+(function(){const cv=$('#rain'),x=cv.getContext('2d');let cols,drops;
+ function rs(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;cols=Math.floor(cv.width/18);drops=Array(cols).fill(0).map(()=>Math.random()*-50)}
+ rs();addEventListener('resize',rs);
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const ch='01<>/{}$#@%&*';
+ setInterval(()=>{x.fillStyle='rgba(7,7,10,.12)';x.fillRect(0,0,cv.width,cv.height);x.fillStyle='#ff2a2a';x.font='14px JetBrains Mono';
+  drops.forEach((d,k)=>{x.fillText(ch[Math.random()*ch.length|0],k*18,d*18);drops[k]=d*18>cv.height&&Math.random()>.975?0:d+1})},70)})();
+</script>
+</body>
+</html>
